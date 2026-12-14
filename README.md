@@ -2,7 +2,7 @@
 
 Classifying transformer oil images into **7 fault types** by fine-tuning and comparing **4 pretrained CNNs** (VGG16, AlexNet, DenseNet121, ResNet50) in PyTorch.
 
-**Authors:** Krishna Shete, Joshith Puli · B.Tech Electrical Engineering project, Government College of Engineering, Aurangabad
+**Authors:** Krishna Shete, Joshith Puli
 
 ## Why this matters
 
@@ -69,6 +69,22 @@ The model outputs a probability for each fault type, so an engineer can see the 
 1. Open the notebook in **Google Colab** with a GPU runtime.
 2. Put the images in Google Drive as `Faults/train`, `Faults/valid` and `Faults/test`, each with class folders `A` to `G`, and update `data_dir` if needed.
 3. Run all cells.
+
+## Dataset
+
+The dataset contains 342 transformer oil images across 7 fault classes
+(243 train / 47 validation / 52 test). It is not included in this
+repository due to its size.
+
+**The dataset is available on request.** If you'd like to use it to
+reproduce or extend this project, please contact me at
+krishna.g.shete@gmail.com or via [LinkedIn](https://www.linkedin.com/in/krishnashete).
+
+Expected folder structure:
+Faults/
+├── train/   A/ B/ C/ D/ E/ F/ G/
+├── valid/   A/ B/ C/ D/ E/ F/ G/
+└── test/    A/ B/ C/ D/ E/ F/ G/
 
 **Libraries:** PyTorch, torchvision, scikit-learn, NumPy, Matplotlib, Pillow
 
