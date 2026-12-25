@@ -2,7 +2,7 @@
 
 Classifying transformer oil images into **7 fault types** by fine-tuning and comparing **4 pretrained CNNs** (VGG16, AlexNet, DenseNet121, ResNet50) in PyTorch.
 
-**Authors:** Krishna Shete, Joshith Puli
+**Authors:** Krishna Shete
 
 ## Why this matters
 
